@@ -1,0 +1,60 @@
+body {
+margin: 0;
+font-family: Tahoma;
+background: #0b0f14;
+color: #e5e7eb;
+}
+
+header {
+background: #020617;
+padding: 20px;
+text-align: center;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+background: #020617;
+}
+
+nav button {
+flex: 1;
+padding: 12px;
+background: #020617;
+color: #38bdf8;
+border: none;
+font-size: 14px;
+}
+
+nav button:hover {
+background: #0f172a;
+}
+
+main {
+padding: 20px;
+}
+
+#terminal {
+background: black;
+padding: 10px;
+}
+
+#output {
+color: #00ff00;
+height: 180px;
+overflow-y: auto;
+font-family: monospace;
+}
+
+#command {
+width: 100%;
+height: 70px;
+background: #020617;
+color: #38bdf8;
+border: none;
+font-family: monospace;
+}
+
+.hidden {
+display: none;
+}
